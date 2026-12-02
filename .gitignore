@@ -1,0 +1,38 @@
+
+# Python virtual environments
+**/venv/
+**/.venv/
+**/env/
+
+# Python cache
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Datasets
+**/dataset/
+**/datasets/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.weights
+
+# Training outputs
+**/runs/
+**/outputs/
+**/checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
